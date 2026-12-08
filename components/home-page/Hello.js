@@ -6,11 +6,6 @@ export default function Hello() {
         <section className='hello'>
             <div className='section-text'>
                 <img
-                    src='/imgs/nicola_moore_small.png'
-                    alt=''
-                    className='nicola_img_mob'
-                />
-                <img
                     src='/imgs/nicola_moore.png'
                     alt=''
                     className='nicola_img'

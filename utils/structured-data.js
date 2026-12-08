@@ -29,7 +29,7 @@ export function siteJsonLd() {
                 description:
                     'Fully qualified psychodynamic psychotherapist registered with UKCP and FPC.',
                 url: absoluteUrl('/about'),
-                image: absoluteUrl('/imgs/nicola_moore_small.png'),
+                image: absoluteUrl('/imgs/nicola_moore.png'),
                 email: CONTACT_EMAIL,
                 knowsAbout: [
                     'Psychotherapy',

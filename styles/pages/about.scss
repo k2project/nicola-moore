@@ -7,8 +7,15 @@
     background-image: url('/imgs/nicola_moore.png');
     background-position: right center;
     height: 62rem;
+    background-color: $COLOR_PHOTO_BG;
     .cover--white {
-        background: rgba(220, 220, 225, 0.1);
+        display: none;
+    }
+}
+// large screens: keep the photo close to the heading instead of the far right
+@include desktop-lg {
+    .nicola .section-img {
+        background-position: left calc(15vw + 50rem) center;
     }
 }
 .nicola .section-stripline h1 {

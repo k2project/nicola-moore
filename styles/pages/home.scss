@@ -16,23 +16,38 @@
         background: rgba(255, 255, 255, 0.1);
     }
 }
+.hello {
+    background-color: $COLOR_PHOTO_BG;
+}
 .hello .cover--white {
-    background: rgba(255, 255, 255, 0.2);
+    display: none;
 }
 
+.hello {
+    overflow-x: clip;
+    // section height; the photo always fills it, so its width is known: height * (788 / 937)
+    --hello-h: max(80vh, 65rem);
+    --hello-img-w: calc(var(--hello-h) * 0.841);
+    --hello-gap: 4rem;
+    // text fills the space between the 15% padding and the photo (photo ends at 85%, like the section above),
+    // but never narrower than a readable minimum; if space runs out the photo runs off the right edge instead
+    --hello-text-w: max(45rem, 70vw - var(--hello-img-w) - var(--hello-gap));
+}
+.hello .section-text {
+    min-height: var(--hello-h);
+}
 .nicola_img {
     position: absolute;
-    right: -5%;
     top: 0;
+    left: calc(15% + var(--hello-text-w) + var(--hello-gap));
     height: 100%;
-    opacity: 0.9;
+    opacity: 0.8;
 }
-.nicola_img_mob {
-    display: none;
+.hello_row {
+    width: var(--hello-text-w);
 }
 .hello_row {
     display: flex;
-    width: 60%;
 }
 .contact {
     padding: 17rem 0 5rem;
@@ -181,9 +196,6 @@
     background-color: crimson;
 }
 @include desktop-sm {
-    .nicola_img {
-        right: -10%;
-    }
     .contact {
         width: 100%;
         padding-right: 15%;
@@ -195,9 +207,6 @@
         .cover--white {
             background: rgba(255, 255, 255, 0.6);
         }
-    }
-    .nicola_img {
-        right: -17%;
     }
     .contact {
         display: block;
@@ -222,27 +231,38 @@
         }
     }
 }
-@media only screen and (max-width: 920px) {
+// below lg there's no room side by side: round photo above full-width text
+@include desktop-sm {
     .hello .cover--white {
         display: none;
     }
     .hello_row {
         width: 100%;
     }
+    // same image, cropped to a circle above the text
+    // 22rem circle showing the photo's full height; the sides are filled with the photo's
+    // background colour. Photo is 18.5rem wide here; her head sits at 43% of its width,
+    // so offset it 11rem - 0.43 * 18.5rem ≈ 3rem from the left to centre her head.
     .nicola_img {
-        display: none;
-    }
-    .nicola_img_mob {
-        display: block;
-        position: absolute;
-        width: 22rem;
+        width: 26rem;
+        height: 26rem;
+        object-fit: contain;
+        object-position: 3rem bottom;
+        background-color: $COLOR_PHOTO_BG;
         border-radius: 50%;
-        top: -8rem;
-        left: 49%;
+        // box-shadow: 0 1.2rem 2rem -0.6rem rgba(0, 0, 0, 0.3);
+        opacity: 1;
+        top: -12rem;
+        left: 50%;
         transform: translateX(-50%);
+        border: white 14px solid;
     }
     .hello .section-text {
-        padding-top: 18rem;
+        padding-top: 22rem;
+        min-height: 80vh;
+    }
+    .therapy-benefits {
+        padding-bottom: 18rem;
     }
 }
 @include mobile {

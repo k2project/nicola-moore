@@ -13,7 +13,10 @@ export default function Online() {
                     </p>
                 </div>
             </div>
-            <div className='section-text bg--secondary-dark' id='online'>
+            <div
+                className='section-text bg--secondary-dark therapy-benefits'
+                id='online'
+            >
                 <h2 className='section-title'>
                     BENEFIT FROM THERAPY
                     <b className='color--theme'> WHEREVER YOU ARE...</b>
@@ -26,11 +29,11 @@ export default function Online() {
                     but one important difference is that with the choice of
                     delivery comes added accessibility. Maybe an online session
                     means that you can find the time, attend when you are able
-                    to and speak in a place that makes you feel more
-                    comfortable – very important factors. Perhaps the unique
-                    experience of coming to my consulting room and sitting
-                    together in-person adds a dimension you find appealing;
-                    whichever it is, I want the choice to be yours.
+                    to and speak in a place that makes you feel more comfortable
+                    – very important factors. Perhaps the unique experience of
+                    coming to my consulting room and sitting together in-person
+                    adds a dimension you find appealing; whichever it is, I want
+                    the choice to be yours.
                 </p>
                 <p>
                     Either way, I offer a safe place for you to tell your story,
