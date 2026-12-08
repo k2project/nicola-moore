@@ -7,8 +7,8 @@ export default function Qualifications() {
                     <div className='section-stripline'>
                         <h1>
                             A fully qualified
-                            <br /> <b>Psychotherapist</b>
-                            <br /> in London
+                            <b className='color--theme'>Psychotherapist</b>
+                            in London
                         </h1>
                     </div>
                 </div>

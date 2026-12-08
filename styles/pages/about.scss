@@ -8,21 +8,44 @@
     background-position: right center;
     height: 62rem;
     background-color: $COLOR_PHOTO_BG;
+    opacity: 0.7;
     .cover--white {
         display: none;
     }
 }
-// large screens: keep the photo close to the heading instead of the far right
+// large screens: centre her in the space between the heading and the 85% line
+// (the right edge of the section text below). The photo always fills the full height:
+// section is max(62rem, 80vh) tall, so photo width = height * 788/937.
+// Heading starts at 15vw and is ~37.7rem wide; +4rem gap -> free space starts at 15vw + 41.7rem,
+// ends at 85vw, centred at 50vw + 20.85rem. Her head sits at 43% of the photo's width.
+// Kept within the 85% line where possible, but never pushed under the heading
+// (on narrower screens it extends past 85% instead of shrinking).
 @include desktop-lg {
     .nicola .section-img {
-        background-position: left calc(15vw + 50rem) center;
+        --about-img-w: calc(max(62rem, 80vh) * 0.841);
+        background-size: auto 110%;
+        background-position: left
+            max(
+                calc(15vw + 41.7rem),
+                min(
+                    calc(50vw + 20.85rem - 0.43 * var(--about-img-w)),
+                    calc(85vw - var(--about-img-w))
+                )
+            )
+            bottom;
     }
 }
 .nicola .section-stripline h1 {
-    font-size: 5rem;
+    font-size: 6rem;
     line-height: 1;
     padding-top: 4rem;
-    font-weight: 200;
+    font-weight: 400;
+    color: #141416;
+
+    b {
+        font-weight: 600;
+        display: block;
+    }
 }
 .professional-bodies {
     padding: 3rem 0;
@@ -71,38 +94,23 @@
     }
 }
 
-@include tablet {
+// below lg: heading moves into a band under the photo; the photo is shown whole
+// (never zoomed or cropped): full width on phones, capped at 75vh and centred on
+// wider screens, with the sides filled by the photo's background colour
+@include desktop-sm {
     .nicola .section-img {
-        padding-top: 20%;
-        background-position: 60% center;
-        .cover--white {
-            background: rgba(220, 220, 225, 0.1);
-        }
-    }
-    .expertise {
-        width: 100%;
-        li {
-            width: 30%;
-            vertical-align: bottom;
-        }
-    }
-}
-@include mobile {
-    .nicola .section-img {
-        background-position: 80% center;
+        background-size: contain;
+        background-position: center bottom;
+        height: min(calc(100vw * 937 / 788), 75vh);
+        min-height: 0;
+        padding: 0;
         margin-bottom: 20rem;
         span {
             display: block;
         }
     }
-    .expertise {
-        li {
-            margin: 1%;
-            width: 48%;
-        }
-    }
     .nicola .section-stripline {
-        background-color: #fff;
+        background-color: $COLOR_PHOTO_BG;
         width: 100%;
         position: absolute;
         bottom: -15rem;
@@ -118,6 +126,24 @@
     }
     .nicola .section-stripline h1 {
         font-size: 3.8rem;
+        background-color: white;
+    }
+}
+@include tablet {
+    .expertise {
+        width: 100%;
+        li {
+            width: 30%;
+            vertical-align: bottom;
+        }
+    }
+}
+@include mobile {
+    .expertise {
+        li {
+            margin: 1%;
+            width: 48%;
+        }
     }
     .professional-bodies {
         li {
@@ -129,10 +155,6 @@
     }
 }
 @include mobile-sm {
-    .nicola .section-img {
-        height: 90vh;
-        background-position: 70% center;
-    }
     .expertise {
         li {
             margin: 0.3rem 0;
@@ -149,10 +171,10 @@
     }
     .nicola .section-stripline h1 {
         font-size: 2.8rem;
+        background-color: white;
         b {
             font-size: 3.4rem;
-            line-height: 1.3;
-            padding-bottom: 2rem;
+            line-height: 1.4;
         }
     }
 }
