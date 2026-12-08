@@ -62,9 +62,10 @@ export const faqs = [
             'Can you be my training therapist whilst I am studying to be a counsellor/psychotherapist?',
         a: (
             <p>
-                Yes, I can be your therapist whilst your train. Please check to
-                see if my training and mode of practice are compatible with your
-                course requirements. I suggest we discuss this further should
+                Yes, I can be your therapist whilst you are training depending
+                on the modality and institution. Please check to see if my
+                training and mode of practice are compatible with your course
+                requirements. I suggest we discuss this further should
                 you be interested.
             </p>
         ),
@@ -73,13 +74,8 @@ export const faqs = [
         q: 'Do you practice from an office? Can we meet face-to-face?',
         a: (
             <p>
-                Currently, I am not practising any face-to-face therapy and all
-                sessions are via VC. This is in line with government
-                requirements and the advice of my professional bodies. If it
-                doesn’t feel that this could work for you please do let us
-                discuss this but in my recent experience, sessions can still
-                function well and often make finding time in your schedule
-                easier.
+                Yes, I have a consulting room in the City of London and offer
+                appointments there on certain days and times.
             </p>
         ),
     },

@@ -20,24 +20,22 @@ export default function Online() {
                 </h2>
 
                 <p>
-                    We are all experiencing a different world right now, much of
-                    it worrying and confusing. In a time when we are told to
-                    keep our distance in order to stay safe, we find we need to
-                    connect more than ever. We are learning new
-                    ways to be together and the same goes for getting the right
-                    support in a time of need.
+                    With in-person or online sessions available, I offer therapy
+                    sessions in the way you prefer. Is one better than the
+                    other? In my opinion, they are just different experiences,
+                    but one important difference is that with the choice of
+                    delivery comes added accessibility. Maybe an online session
+                    means that you can find the time, attend when you are able
+                    to and speak in a place that makes you feel more
+                    comfortable – very important factors. Perhaps the unique
+                    experience of coming to my consulting room and sitting
+                    together in-person adds a dimension you find appealing;
+                    whichever it is, I want the choice to be yours.
                 </p>
                 <p>
-                    With therapy online – via Video Conference - we can meet
-                    without the usual restrictions of place and time that
-                    previously often made it tricky.
-                </p>
-                <p>
-                    I can still offer a safe place for you to explore your
-                    feelings and work through difficult issues. Why not try out
-                    a session and we can take it from there. Therapy is about
-                    establishing a rapport and my positive experiences with VC
-                    have shown this can happen online too.
+                    Either way, I offer a safe place for you to tell your story,
+                    explore your feelings and together we can navigate the
+                    issues that are troubling you.
                 </p>
                 <p>
                     <strong>

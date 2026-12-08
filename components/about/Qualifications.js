@@ -92,18 +92,6 @@ export default function Qualifications() {
                         </li>
                         <li>
                             <a
-                                href='https://www.forensicpsychotherapy.org/'
-                                target='_blank'
-                                rel='noopener noreferrer'
-                            >
-                                <img
-                                    src='/imgs/iafp.png'
-                                    alt='International Association for Forensic Psychotherapy (IAFP)'
-                                />
-                            </a>
-                        </li>
-                        <li>
-                            <a
                                 href='https://www.psychologytoday.com/gb/counselling/nicola-moore-london-eng/759637'
                                 target='_blank'
                                 rel='noopener noreferrer'
@@ -119,12 +107,12 @@ export default function Qualifications() {
                     <p id='membership'>
                         <strong>
                             I am a registered member of the United Kingdom
-                            Council for Psychotherapy (UKCP) and Foundation for
-                            Psychotherapy & Counseling (FPC) and adhere to their
-                            Code of Ethics and Professional Practice. I am a
-                            member of the International Association for Forensic
-                            Psychotherapy (IAFP). I hold an enhanced certificate
-                            from the Disclosure and Barring Service.
+                            Council for Psychotherapy (UKCP) and the Foundation
+                            for Psychotherapy &amp; Counseling (FPC) and adhere
+                            to their Code of Ethics and Professional Practice. I
+                            hold an enhanced certificate from the Disclosure and
+                            Barring Service. I regularly attend CPD events to
+                            maintain and advance my practice.
                         </strong>
                     </p>
                 </div>

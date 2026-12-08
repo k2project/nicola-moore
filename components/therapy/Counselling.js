@@ -17,7 +17,7 @@ export default function Counselling() {
                     then at other times, it is felt in more subtle, nuanced
                     ways, where fleeting moments produce something indescribable
                     and even healing. It’s a difficult thing to pin down but I am asked about it so often that I feel it is important to try to
-                    explain what therapy can do;  and aslo what it might not do. I will always be open to discuss this with you.
+                    explain what therapy can do;  and also what it might not do. I will always be open to discuss this with you.
                 </strong>
             </p>
             <p>
@@ -30,7 +30,7 @@ export default function Counselling() {
                 you do, then we can work towards giving you choices of HOW you
                 could feel and behave in the future. It might be that you feel this way
                 because of your past experiences of people which have been
-                traumatic, painful or have let you down If you could understand
+                traumatic, painful or have let you down. If you could understand
                 your feelings better, maybe identify a pattern and develop some
                 control over them, then theres a real chance of being that
                 different version of yourself.
@@ -40,7 +40,7 @@ export default function Counselling() {
                 between counselling and psychotherapy? They can perhaps be
                 differentiated broadly by their depth and direction: counselling
                 can feel more structured, tackle identified symptoms and need
-                defined goals whilst psychotherapy thrives with less of an agenda
+                defined goals. Psychotherapy thrives with less of an agenda
                 and is best suited to dealing with more profound, intractable
                 issues such as trauma, abuse or a difficult childhood. But in
                 reality, the similarities are greater, the ebb and the flow
@@ -48,28 +48,17 @@ export default function Counselling() {
             </p>
             <p>
                 The length of therapy is possibly a better way to look at the
-                question. You might come to 
-                <q>
-                    <b>Short Term</b>
-                </q>
-                {' or '}
-                <q>
-                    <b>Time-Limited</b>
-                </q>
-                <b> counselling</b> via a private health provider who will
-                generally fund between 6-12 sessions. This would allow us time
-                to work on the symptoms you have – psychological and even physical –
-                and we can explore your experience of these in the context of
-                your life today and your history. We would work together to find
-                links, patterns and clues to help us understand what might be
-                happening to you. We can work on ideas, workshop some{' '}
-                ‘what if’s’, trial some ‘how about’s’. We can work
-                together towards a better expression of your feelings that are
-                more manageable, with the goal of lessening your symptoms and
-                setting a better path ahead. If your day-to-day regulation of
-                your feelings can be improved, your emotional competency can be
-                increased and we can really get you back on your feet with some
-                sessions of short to medium term counselling.
+                question. You might come to therapy via a private health
+                provider who will generally fund between 12 and 20 sessions.
+                This would allow us time to work on the symptoms you have –
+                psychological and even physical – and we can explore your
+                experience of these in the context of your life today and your
+                history. We would work together to find links, patterns and
+                clues to help us understand what might be happening to you. We
+                can work on ideas, workshop some ‘what if’s’, trial some ‘how
+                about’s’. We can work together towards a better expression of
+                your feelings that are more manageable and better regulated
+                day-to-day.
             </p>
             <p>
                 <b>Longer term, Open-Ended psychotherapy</b> is better suited to

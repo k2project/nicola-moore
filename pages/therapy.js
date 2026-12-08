@@ -16,7 +16,7 @@ export default function Therapy() {
         <Fragment>
             <Seo
                 title='Therapy, Fees & FAQs'
-                description='What counselling and psychotherapy involve, fees (£50 initial consultation, £85 per session), health insurers accepted and answers to common questions.'
+                description='What counselling and psychotherapy involve, fees (£100 per 50-minute session), health insurers accepted and answers to common questions.'
                 path='/therapy'
             />
             <JsonLd id='faq' data={faqJsonLd(faqs)} />
